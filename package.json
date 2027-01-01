@@ -1,5 +1,5 @@
 {
-  "name": "my-react-app",
+  "name": "react-reference-tutorial",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -60,13 +60,13 @@
   "main": "postcss.config.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mahapatra079/my-app.git"
+    "url": "git+https://github.com/mahapatra079/react-reference-tutorial.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/mahapatra079/my-app/issues"
+    "url": "https://github.com/mahapatra079/react-reference-tutorial/issues"
   },
   "homepage": "http://localhost:3000"
 }
